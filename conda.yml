@@ -1,0 +1,8 @@
+name: django-rest-spike-env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - django
+  - djangorestframework=3.16.1
+  - python=3.12
